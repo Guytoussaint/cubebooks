@@ -39,6 +39,10 @@ const result = allocateLineTax(
 // result[1].taxAmount === 37.44   -> 149.75 in total, exactly
 ```
 
+## Working with an autonomous AI agent
+
+A 4-minute video (in French) shows how this code came out of a day of work with an autonomous coding agent: what the agent did on its own, where it went wrong, and how the mistake was caught. See [`agent-demo/`](agent-demo/), or go straight to the [video](agent-demo/demo.mp4).
+
 ## Run the tests
 
 ```bash
