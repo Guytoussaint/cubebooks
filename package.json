@@ -1,0 +1,16 @@
+{
+  "name": "cubebooks-line-tax",
+  "version": "1.0.0",
+  "description": "Per-line sales tax allocation that ties to the invoice total to the cent. Extract from CubeBooks.",
+  "license": "MIT",
+  "author": "Guyverson Vernous",
+  "main": "src/line-tax.ts",
+  "scripts": {
+    "test": "vitest run",
+    "type-check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
