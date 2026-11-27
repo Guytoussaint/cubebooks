@@ -2,6 +2,10 @@
 
 **Vidéo (3 min 43 s) :** [demo.mp4](demo.mp4)
 
+
+https://github.com/user-attachments/assets/d30a9e9c-9569-4ee8-9006-ca7f9a82a271
+
+
 Le 8 septembre 2026, un agent de codage (Claude Code) a audité CubeBooks, mon application de tenue de livres automatisée, contre le grand livre réel. Cette page résume ce qui s'est passé. Les citations en anglais viennent des messages de commit que l'agent a écrits ce jour-là. Les détails confidentiels sont masqués.
 
 ## En bref
